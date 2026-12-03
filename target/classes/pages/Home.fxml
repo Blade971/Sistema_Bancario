@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.controllers.HomeController"
+    spacing="16" alignment="TOP_CENTER" prefWidth="480" prefHeight="720" styleClass="screen">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24" />
+    </padding>
+    <HBox>
+        <Button text="←" onAction="#back" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button text="Perfil" onAction="#profile" />
+    </HBox>
+    <VBox maxWidth="340" spacing="12" styleClass="bank-card">
+        <HBox alignment="CENTER_LEFT" spacing="8">
+            <Label fx:id="numero" text="**** ****" styleClass="number" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Ver" onAction="#eye" />
+        </HBox>
+        <Label fx:id="saldo" styleClass="balance" />
+        <HBox alignment="CENTER_LEFT">
+            <Label fx:id="nombre" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Eliminar" onAction="#delete" />
+        </HBox>
+    </VBox>
+    <Region prefHeight="36" />
+    <Button text="MOVIMIENTOS" onAction="#movements" prefWidth="200" />
+    <Button text="TRANSFERENCIA" onAction="#transfer" prefWidth="200" />
+    <Button text="DEPÓSITO" onAction="#deposit" prefWidth="200" />
+</VBox>

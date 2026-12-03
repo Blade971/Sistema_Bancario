@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.controllers.RegisterController"
+    spacing="16" alignment="TOP_CENTER" prefWidth="480" prefHeight="720" styleClass="screen">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24" />
+    </padding>
+    <HBox>
+        <Button text="←" onAction="#back" />
+    </HBox>
+    <Label text="REGISTRO..." styleClass="heading" />
+    <VBox spacing="8" maxWidth="320">
+        <Label text="NOMBRE..." />
+        <TextField fx:id="nombre" />
+        <Label text="TELÉFONO..." />
+        <TextField fx:id="telefono" />
+        <Label text="CONTRASEÑA..." />
+        <PasswordField fx:id="password" />
+        <Label text="CONFIRMAR CONTRASEÑA..." />
+        <PasswordField fx:id="confirmacion" />
+        <Label text="CORREO..." />
+        <TextField fx:id="correo" />
+    </VBox>
+    <Button text="ENTER" onAction="#register" />
+</VBox>

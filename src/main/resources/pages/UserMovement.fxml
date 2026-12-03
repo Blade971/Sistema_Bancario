@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.ejemplo.controllers.MovementController" prefWidth="480" prefHeight="720">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <Button text="←" onAction="#onBack" />
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="15" alignment="TOP_CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <VBox spacing="10" maxWidth="300"
+                style="-fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 10; -fx-background-radius: 10;">
+                <padding>
+                    <Insets top="15" right="15" bottom="15" left="15" />
+                </padding>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label fx:id="lblNumber" text="**** ****"
+                        style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Button text="👁" onAction="#onEye"
+                        style="-fx-background-color: transparent; -fx-text-fill: black;" />
+                </HBox>
+                <Label fx:id="lblAmount" style="-fx-font-size: 32px;" />
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label fx:id="lblName" underline="true" />
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Button text="Eliminar" onAction="#onDelete" />
+                </HBox>
+            </VBox>
+            <Label fx:id="lblTitle" text="Movimientos" />
+            <TableView fx:id="table" VBox.vgrow="ALWAYS">
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                </columnResizePolicy>
+                <columns>
+                    <TableColumn fx:id="colDestinario" text="destinatario" />
+                    <TableColumn fx:id="colFecha" text="fecha" />
+                    <TableColumn fx:id="colMetodoPago" text="método de pago" />
+                    <TableColumn fx:id="colPago" text="pago" />
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

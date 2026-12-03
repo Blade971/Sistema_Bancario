@@ -1,0 +1,8 @@
+com\ejemplo\App.class
+com\ejemplo\models\Product.class
+module-info.class
+com\ejemplo\controllers\MainController.class
+com\ejemplo\Database\DBConnect.class
+com\ejemplo\controllers\ProductController.class
+com\ejemplo\dao\ProductDAO.class
+com\ejemplo\SystemInfo.class

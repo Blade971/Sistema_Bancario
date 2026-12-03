@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.ejemplo.controllers.VistaController"
+    prefWidth="480" prefHeight="720">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <Button fx:id="btnBack" text="←" onAction="#onBack" />
+            <TextField fx:id="inputSearch" promptText="search" HBox.hgrow="ALWAYS" />
+            <Button text="Perfil" onAction="#onProfile" />
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="table">
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+            </columnResizePolicy>
+            <columns>
+                <TableColumn fx:id="colName" text="nombre">
+                    <cellValueFactory>
+                        <PropertyValueFactory property="nombre" />
+                    </cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colNumero" text="num. cuenta">
+                    <cellValueFactory>
+                        <PropertyValueFactory property="numCuenta" />
+                    </cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colEstatus" text="estatus">
+                    <cellValueFactory>
+                        <PropertyValueFactory property="estatus" />
+                    </cellValueFactory>
+                </TableColumn>
+                <TableColumn fx:id="colMore" text="saber mas" />
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

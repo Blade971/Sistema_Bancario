@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.controllers.PaymentController"
+    spacing="16" alignment="TOP_CENTER" prefWidth="480" prefHeight="720" styleClass="screen">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24" />
+    </padding>
+    <HBox>
+        <Button text="←" onAction="#back" />
+    </HBox>
+    <Label text="TRANSFERENCIA..." styleClass="heading" />
+    <VBox spacing="12" maxWidth="320">
+        <Label text="NÚM. CUENTA..." />
+        <TextField fx:id="numero" />
+        <Label text="DESTINATARIO..." />
+        <TextField fx:id="nombre" />
+        <Label text="CANTIDAD..." />
+        <TextField fx:id="cantidad" />
+    </VBox>
+    <Region prefHeight="30" />
+    <Button text="TRANSFERIR" onAction="#submit" />
+    <Label text="Operación simulada, sin dinero real" styleClass="muted" />
+</VBox>

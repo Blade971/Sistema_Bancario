@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.controllers.ProfileController"
+    spacing="16" alignment="TOP_CENTER" prefWidth="480" prefHeight="720" styleClass="screen">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24" />
+    </padding>
+    <HBox>
+        <Button text="←" onAction="#back" />
+    </HBox>
+    <Label text="◉" style="-fx-font-size: 85px;" />
+    <VBox spacing="18" maxWidth="350">
+        <Label text="NOMBRE..." />
+        <HBox alignment="CENTER_LEFT">
+            <Label fx:id="nombre" wrapText="true" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Cambiar" onAction="#changeName" />
+        </HBox>
+        <Label text="CORREO..." />
+        <HBox alignment="CENTER_LEFT">
+            <Label fx:id="correo" wrapText="true" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Cambiar" onAction="#changeEmail" />
+        </HBox>
+        <Label text="NÚM. TEL..." />
+        <HBox alignment="CENTER_LEFT">
+            <Label fx:id="telefono" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Cambiar" onAction="#changePhone" />
+        </HBox>
+        <HBox alignment="CENTER_LEFT">
+            <Label text="CONTRASEÑA..." />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Cambiar" onAction="#changePassword" />
+        </HBox>
+    </VBox>
+    <Region prefHeight="30" />
+    <Button text="CERRAR SESIÓN" onAction="#logout" />
+</VBox>
