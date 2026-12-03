@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class DBConnect {
 
-    private static final String urlConnection = "jdbc:mysql://localhost:4001/example";
+    private static final String urlConnection = "jdbc:mysql://localhost:4001/sistemaBancario";
     private static final String user = "root";
     private static final String password = "250407";
 

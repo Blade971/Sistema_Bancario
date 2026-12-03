@@ -11,7 +11,7 @@
     <Label text="LOGIN..." styleClass="heading" />
     <Region prefHeight="30" />
     <VBox spacing="8" maxWidth="320">
-        <Label text="NOMBRE / CORREO..." />
+        <Label text="CORREO..." />
         <TextField fx:id="txtName" />
         <Label text="CONTRASEÑA..." />
         <HBox spacing="5">

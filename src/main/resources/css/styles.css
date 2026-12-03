@@ -1,21 +1,75 @@
-.root{
-    -fx-background-color: #f4f6f9;
-    -fx-font-family: Arial, Helvetica, sans-serif;
-}
+ .root {
+     -fx-background-color: #fafafa;
+     -fx-font-family: Arial;
+     -fx-font-size: 13px;
+ }
 
-.label{
-    -fx-font-size: 15px;
-    -fx-text-fill: #333333;
-}
+ .label {
+     -fx-text-fill: #202020;
+ }
 
-.button{
-    -fx-background-color: #2563eb;
-    -fx-text-fill: white;
-    -fx-font-size: 14px;
-    -fx-border-radius: 6px;
-    -fx-cursor: hand;
-}
+ .heading {
+     -fx-font-size: 28px;
+     -fx-font-weight: bold;
+ }
 
-button:hover{
-    -fx-background-color: #1d4ed8;
-}
+ .button {
+     -fx-background-color: white;
+     -fx-border-color: #555;
+     -fx-border-radius: 5;
+     -fx-background-radius: 5;
+     -fx-text-fill: #222;
+     -fx-padding: 7 14;
+     -fx-cursor: hand;
+ }
+
+ .button:hover {
+     -fx-background-color: #e9e9e9;
+ }
+
+ .text-field {
+     -fx-background-color: white;
+     -fx-border-color: #777;
+     -fx-border-radius: 3;
+     -fx-background-radius: 3;
+ }
+
+ .bank-card {
+     -fx-border-color: #333;
+     -fx-border-width: 2;
+     -fx-border-radius: 8;
+     -fx-padding: 16;
+     -fx-background-color: white;
+     -fx-background-radius: 8;
+ }
+
+ .number {
+     -fx-font-size: 20px;
+     -fx-font-weight: bold;
+ }
+
+ .balance {
+     -fx-font-size: 30px;
+ }
+
+ .muted {
+     -fx-text-fill: #666;
+     -fx-font-size: 11px;
+ }
+
+ .table-view {
+     -fx-background-color: white;
+     -fx-border-color: #777;
+ }
+
+ .table-view .column-header {
+     -fx-background-color: #eee;
+ }
+
+ .table-row-cell {
+     -fx-cell-size: 44px;
+ }
+
+ .hyperlink {
+     -fx-text-fill: #333;
+ }
