@@ -1,4 +1,4 @@
-# Guía de Estudio: Sistema Bancario (`Java`, `JavaFX`, `XML/FXML` y `SQL`)
+# Guía de Estudio: Sistema Bancario (`Java`, `JavaFX`, `XML/FXML`)
 
 Guía técnica sobre cómo interactúan las capas de interfaz, lógica de negocio y persistencia dentro de un sistema bancario de escritorio.
 
@@ -48,9 +48,3 @@ El proyecto separa responsabilidades en cuatro capas principales:
 - **`FXMLLoader`**: Lee el archivo `.fxml`, instancia los elementos gráficos declarados y los vincula con la clase indicada en el atributo `fx:controller`.
 - **`fx:id` y `@FXML`**: El atributo `fx:id` asigna un identificador único a un nodo en el `.fxml`, mientras que la anotación `@FXML` en el controlador inyecta esa instancia en una variable Java.
 - **Manejadores de eventos (`onAction="#..."`)**: Asocian eventos de los controles visuales con métodos marcados con `@FXML` dentro del controlador correspondiente.
-
----
-
-## 5. SQL: Modelado, integridad y consultas
-
--
