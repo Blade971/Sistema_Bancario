@@ -1,0 +1,139 @@
+
+<?fxml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.ProfileController"
+      alignment="TOP_CENTER"
+      spacing="20"
+      prefWidth="480"
+      prefHeight="720"
+      styleClass="profile-root">
+
+    <stylesheets>
+        <URL value="@../css/styles.css" />
+    </stylesheets>
+
+    <padding>
+        <Insets top="25" right="28" bottom="25" left="28"/>
+    </padding>
+
+    <!-- Barra superior -->
+    <HBox alignment="CENTER_LEFT">
+        <Button text="←"
+                onAction="#back"
+                styleClass="profile-back"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Label text="BUCKME"
+               styleClass="profile-logo"/>
+    </HBox>
+
+    <!-- Encabezado -->
+    <VBox alignment="CENTER" spacing="8">
+        <Label text="◉" styleClass="profile-avatar"/>
+        <Label text="Mi perfil" styleClass="profile-title"/>
+        <Label text="Administra tu información personal"
+               styleClass="profile-subtitle"/>
+    </VBox>
+
+    <!-- Información personal -->
+    <VBox spacing="17" maxWidth="360"
+          styleClass="profile-card">
+
+        <Label text="INFORMACIÓN PERSONAL"
+               styleClass="profile-section-title"/>
+
+        <!-- Nombre -->
+        <VBox spacing="7">
+            <Label text="Nombre completo"
+                   styleClass="profile-field-title"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="10"
+                  styleClass="profile-field">
+                <Label fx:id="nombre"
+                       wrapText="true"
+                       maxWidth="230"
+                       styleClass="profile-value"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Cambiar"
+                        onAction="#changeName"
+                        styleClass="profile-edit"/>
+            </HBox>
+        </VBox>
+
+        <!-- Correo -->
+        <VBox spacing="7">
+            <Label text="Correo electrónico"
+                   styleClass="profile-field-title"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="10"
+                  styleClass="profile-field">
+                <Label fx:id="correo"
+                       wrapText="true"
+                       maxWidth="230"
+                       styleClass="profile-value"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Cambiar"
+                        onAction="#changeEmail"
+                        styleClass="profile-edit"/>
+            </HBox>
+        </VBox>
+
+        <!-- Teléfono -->
+        <VBox spacing="7">
+            <Label text="Número telefónico"
+                   styleClass="profile-field-title"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="10"
+                  styleClass="profile-field">
+                <Label fx:id="telefono"
+                       styleClass="profile-value"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Cambiar"
+                        onAction="#changePhone"
+                        styleClass="profile-edit"/>
+            </HBox>
+        </VBox>
+
+        <!-- Contraseña -->
+        <VBox spacing="7">
+            <Label text="Seguridad"
+                   styleClass="profile-field-title"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="10"
+                  styleClass="profile-field">
+                <Label text="Contraseña"
+                       styleClass="profile-value"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Cambiar"
+                        onAction="#changePassword"
+                        styleClass="profile-edit"/>
+            </HBox>
+        </VBox>
+
+    </VBox>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <!-- Cerrar sesión -->
+    <Button text="CERRAR SESIÓN"
+            onAction="#logout"
+            maxWidth="360"
+            styleClass="profile-logout"/>
+
+    <Label text="BUCKME • Tu dinero, bajo control"
+           styleClass="profile-footer"/>
+
+</VBox>

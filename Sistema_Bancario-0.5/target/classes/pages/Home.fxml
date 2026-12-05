@@ -1,0 +1,205 @@
+
+<?fxml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.HomeController"
+      prefWidth="480"
+      prefHeight="720"
+      spacing="0"
+      styleClass="home-root"
+      stylesheets="@../css/styles.css">
+
+    <padding>
+        <Insets top="25" right="28" bottom="25" left="28"/>
+    </padding>
+
+    <!-- ENCABEZADO -->
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+
+        <VBox spacing="2">
+            <Label text="BuckMe."
+                   styleClass="home-logo"/>
+
+            <Label text="Tu dinero, simple y a la mano."
+                   styleClass="home-subtitle"/>
+        </VBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button text="Perfil"
+                onAction="#profile"
+                styleClass="profile-button"/>
+
+    </HBox>
+
+    <Region prefHeight="28"/>
+
+    <!-- BIENVENIDA -->
+
+    <VBox spacing="5">
+
+        <Label text="Mi cuenta"
+               styleClass="home-heading"/>
+
+        <Label text="Administra tu dinero fácilmente."
+               styleClass="home-subtitle"/>
+
+    </VBox>
+
+    <Region prefHeight="20"/>
+
+    <!-- TARJETA BANCARIA -->
+
+    <VBox spacing="16"
+          maxWidth="Infinity"
+          styleClass="bank-card">
+
+        <HBox alignment="CENTER_LEFT">
+
+            <Label text="SALDO DISPONIBLE"
+                   styleClass="card-caption"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label text="BuckMe"
+                   styleClass="card-brand"/>
+
+        </HBox>
+
+        <Label fx:id="saldo"
+               text="$ 0.00"
+               styleClass="balance"/>
+
+        <Region prefHeight="5"/>
+
+        <HBox alignment="CENTER_LEFT" spacing="8">
+
+            <Label fx:id="numero"
+                   text="**** ****"
+                   styleClass="number"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="Ver"
+                    onAction="#eye"
+                    styleClass="card-eye"/>
+
+        </HBox>
+
+        <Separator styleClass="card-separator"/>
+
+        <HBox alignment="CENTER_LEFT">
+
+            <VBox spacing="4">
+
+                <Label text="TITULAR"
+                       styleClass="card-caption"/>
+
+                <Label fx:id="nombre"
+                       text="Usuario"
+                       styleClass="card-name"/>
+
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="Eliminar"
+                    onAction="#delete"
+                    styleClass="delete-button"/>
+
+        </HBox>
+
+    </VBox>
+
+    <Region prefHeight="30"/>
+
+    <!-- OPERACIONES -->
+
+    <Label text="Operaciones"
+           styleClass="home-heading"/>
+
+    <Label text="¿Qué deseas hacer hoy?"
+           styleClass="home-subtitle"/>
+
+    <Region prefHeight="16"/>
+
+    <GridPane hgap="10" vgap="10">
+
+        <columnConstraints>
+            <ColumnConstraints percentWidth="50"/>
+            <ColumnConstraints percentWidth="50"/>
+        </columnConstraints>
+
+        <!-- TRANSFERENCIA -->
+
+        <VBox GridPane.columnIndex="0"
+              GridPane.rowIndex="0"
+              styleClass="operation-card"
+              alignment="CENTER"
+              spacing="10"
+              onMouseClicked="#transfer">
+
+            <Label text="↗"
+                   styleClass="operation-icon"/>
+
+            <Label text="Transferir"
+                   styleClass="operation-title"/>
+
+            <Label text="Envía dinero"
+                   styleClass="operation-description"/>
+
+            <Button text="TRANSFERIR"
+                    onAction="#transfer"
+                    maxWidth="Infinity"
+                    styleClass="operation-button"/>
+
+        </VBox>
+
+        <!-- DEPOSITO -->
+
+        <VBox GridPane.columnIndex="1"
+              GridPane.rowIndex="0"
+              styleClass="operation-card"
+              alignment="CENTER"
+              spacing="10">
+
+            <Label text="+"
+                   styleClass="operation-icon"/>
+
+            <Label text="Depositar"
+                   styleClass="operation-title"/>
+
+            <Label text="Añade dinero"
+                   styleClass="operation-description"/>
+
+            <Button text="DEPOSITAR"
+                    onAction="#deposit"
+                    maxWidth="Infinity"
+                    styleClass="operation-button"/>
+
+        </VBox>
+
+    </GridPane>
+
+    <Region prefHeight="22"/>
+
+    <!-- MOVIMIENTOS -->
+
+    <Button text="CONSULTAR MOVIMIENTOS"
+            onAction="#movements"
+            maxWidth="Infinity"
+            styleClass="movements-button"/>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <!-- PIE -->
+
+    <Label text="BUCKME · BANCA SIMPLE Y SEGURA"
+           styleClass="home-footer"/>
+
+</VBox>

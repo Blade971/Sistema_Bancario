@@ -1,0 +1,1058 @@
+
+/* =====================================
+   BUCKME - LOGIN
+   ===================================== */
+
+.login-root {
+    -fx-background-color: #F8F2E9;
+}
+
+.login-content {
+    -fx-padding: 10px;
+}
+
+/* LOGOTIPO */
+
+.logo-box {
+    -fx-background-color: #A97868;
+    -fx-background-radius: 18px;
+}
+
+.logo-letter {
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+}
+
+/* TITULOS */
+
+.login-title {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 38px;
+    -fx-font-weight: normal;
+}
+
+.login-subtitle {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 15px;
+}
+
+/* ETIQUETAS */
+
+.field-label {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* CAMPOS */
+
+.buckme-input {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 17px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 17px;
+    -fx-border-width: 1px;
+    -fx-padding: 13px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #B6AA9C;
+}
+
+.buckme-input:focused {
+    -fx-border-color: #A97868;
+    -fx-border-width: 1.5px;
+}
+
+/* BOTON VER CONTRASEÑA */
+
+.buckme-eye {
+    -fx-background-color: transparent;
+    -fx-text-fill: #806D60;
+    -fx-cursor: hand;
+}
+
+.buckme-eye:hover {
+    -fx-text-fill: #A97868;
+}
+
+/* REGISTRO */
+
+.buckme-link {
+    -fx-text-fill: #A97868;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+    -fx-padding: 5px 0;
+}
+
+.buckme-link:hover {
+    -fx-text-fill: #49382F;
+}
+
+/* BOTON PRINCIPAL */
+
+.buckme-button {
+    -fx-background-color: #49382F;
+    -fx-background-radius: 22px;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 14px;
+    -fx-cursor: hand;
+}
+
+.buckme-button:hover {
+    -fx-background-color: #665044;
+}
+
+.buckme-button:pressed {
+    -fx-background-color: #382A24;
+}
+
+/* TEXTO INFORMATIVO */
+
+.login-tip {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 11px;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+
+/* =========================================
+   BUCKME - HOME / DASHBOARD
+   ========================================= */
+
+.home-root {
+    -fx-background-color: #F8F2E9;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ENCABEZADO */
+
+.home-logo {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+}
+
+.home-subtitle {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 12px;
+}
+
+.home-heading {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+.profile-button {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 17px;
+    -fx-cursor: hand;
+}
+
+.profile-button:hover {
+    -fx-background-color: #CDBA9D;
+}
+
+/* TARJETA BANCARIA */
+
+.bank-card {
+    -fx-background-color: #49382F;
+    -fx-background-radius: 22px;
+    -fx-padding: 23px;
+    -fx-effect: dropshadow(
+        gaussian, rgba(73,56,47,0.17), 15, 0, 0, 5
+    );
+}
+
+.card-caption {
+    -fx-text-fill: #D9C8AA;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.card-brand {
+    -fx-text-fill: #E9DDC9;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.balance {
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.number {
+    -fx-text-fill: #E9DDC9;
+    -fx-font-size: 14px;
+}
+
+.card-name {
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.card-eye {
+    -fx-background-color: #665044;
+    -fx-text-fill: #FFFCF7;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+
+.card-eye:hover {
+    -fx-background-color: #806354;
+}
+
+.card-separator {
+    -fx-background-color: #806D60;
+}
+
+/* ELIMINAR */
+
+.delete-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D9A99A;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+/* OPERACIONES */
+
+.operation-card {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 18px;
+    -fx-border-color: #E5D9C9;
+    -fx-border-radius: 18px;
+    -fx-padding: 15px 12px;
+}
+
+.operation-icon {
+    -fx-text-fill: #A97868;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.operation-title {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.operation-description {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 11px;
+}
+
+.operation-button {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 12px;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 9px;
+    -fx-cursor: hand;
+}
+
+.operation-button:hover {
+    -fx-background-color: #CDBA9D;
+}
+
+/* MOVIMIENTOS */
+
+.movements-button {
+    -fx-background-color: #49382F;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 18px;
+    -fx-padding: 14px;
+    -fx-cursor: hand;
+}
+
+.movements-button:hover {
+    -fx-background-color: #665044;
+}
+
+/* PIE */
+
+.home-footer {
+    -fx-text-fill: #A99A88;
+    -fx-font-size: 9px;
+    -fx-alignment: center;
+}
+
+
+/* =========================================
+   BUCKME - DEPOSIT
+   ========================================= */
+
+.deposit-root {
+    -fx-background-color: #F8F2E9;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ENCABEZADO */
+
+.deposit-logo {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+.deposit-back {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 50px;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+.deposit-back:hover {
+    -fx-background-color: #CDBA9D;
+}
+
+/* TITULOS */
+
+.deposit-title {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.deposit-subtitle {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 13px;
+}
+
+/* TARJETA DEL FORMULARIO */
+
+.deposit-card {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 22px;
+    -fx-border-color: #E5D9C9;
+    -fx-border-radius: 22px;
+    -fx-padding: 22px;
+    -fx-effect: dropshadow(
+        gaussian, rgba(73,56,47,0.08), 12, 0, 0, 3
+    );
+}
+
+/* ETIQUETAS */
+
+.deposit-label {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* CAMPOS */
+
+.deposit-input {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 14px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 14px;
+    -fx-padding: 12px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #B6AA9C;
+}
+
+.deposit-input:focused {
+    -fx-border-color: #A97868;
+}
+
+/* REENVIAR CODIGO */
+
+.deposit-resend {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 12px;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+.deposit-resend:hover {
+    -fx-background-color: #CDBA9D;
+}
+
+/* CONFIRMAR */
+
+.deposit-submit {
+    -fx-background-color: #49382F;
+    -fx-text-fill: #FFFCF7;
+    -fx-background-radius: 20px;
+    -fx-padding: 14px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.deposit-submit:hover {
+    -fx-background-color: #665044;
+}
+
+.deposit-submit:pressed {
+    -fx-background-color: #382A24;
+}
+
+/* AVISOS */
+
+.deposit-notice {
+    -fx-text-fill: #A97868;
+    -fx-font-size: 11px;
+}
+
+.deposit-footer {
+    -fx-text-fill: #A99A88;
+    -fx-font-size: 9px;
+}
+
+
+/* =========================================
+   BUCKME - MOVEMENTS
+   ========================================= */
+
+.movements-root {
+    -fx-background-color: #F8F2E9;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ENCABEZADO */
+
+.movement-logo {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.movement-back {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 50px;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+.movement-back:hover {
+    -fx-background-color: #CDBA9D;
+}
+
+.movement-profile {
+    -fx-background-color: #D9C8AA;
+    -fx-text-fill: #49382F;
+    -fx-background-radius: 18px;
+    -fx-cursor: hand;
+}
+
+/* TITULOS */
+
+.movement-title {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+}
+
+.movement-subtitle {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 12px;
+}
+
+.movement-section-title {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* BUSCADOR */
+
+.movement-search {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 15px;
+    -fx-border-color: #E5D9C9;
+    -fx-border-radius: 15px;
+    -fx-border-width: 1px;
+    -fx-padding: 5px 12px;
+}
+
+.search-icon {
+    -fx-text-fill: #A97868;
+    -fx-font-size: 23px;
+}
+
+.movement-input {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #B6AA9C;
+    -fx-font-size: 13px;
+}
+
+/* TABLA */
+
+.buckme-table {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 16px;
+    -fx-border-color: #E5D9C9;
+    -fx-border-radius: 16px;
+    -fx-padding: 5px;
+    -fx-table-cell-border-color: #F0E8DC;
+    -fx-selection-bar: #D9C8AA;
+    -fx-selection-bar-non-focused: #E9DDC9;
+}
+
+.buckme-table .column-header-background {
+    -fx-background-color: #49382F;
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.buckme-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 42px;
+}
+
+.buckme-table .column-header .label {
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.buckme-table .table-cell {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 11px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12px 5px;
+}
+
+.buckme-table .table-row-cell {
+    -fx-background-color: #FFFCF7;
+    -fx-cell-size: 48px;
+}
+
+.buckme-table .table-row-cell:odd {
+    -fx-background-color: #F8F2E9;
+}
+
+.buckme-table .table-row-cell:selected {
+    -fx-background-color: #D9C8AA;
+}
+
+.buckme-table .placeholder .label {
+    -fx-text-fill: #806D60;
+}
+
+/* PIE */
+
+.movement-footer {
+    -fx-text-fill: #A99A88;
+    -fx-font-size: 9px;
+}
+
+
+/* ==============================
+   BUCKME - PROFILE
+============================== */
+
+.profile-root {
+    -fx-background-color: #F8F2E9;
+}
+
+.profile-logo {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+    -fx-letter-spacing: 2px;
+}
+
+.profile-back {
+    -fx-background-color: #E9DDC9;
+    -fx-text-fill: #49382F;
+    -fx-font-size: 20px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-min-width: 42px;
+    -fx-min-height: 38px;
+}
+
+.profile-avatar {
+    -fx-font-size: 72px;
+    -fx-text-fill: #A97868;
+    -fx-background-color: #E9DDC9;
+    -fx-background-radius: 100px;
+    -fx-min-width: 110px;
+    -fx-min-height: 110px;
+    -fx-alignment: center;
+}
+
+.profile-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.profile-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #806D60;
+}
+
+.profile-card {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 20px;
+    -fx-padding: 22px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 20px;
+}
+
+.profile-section-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A97868;
+}
+
+.profile-field-title {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #806D60;
+}
+
+.profile-field {
+    -fx-background-color: #F8F2E9;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 10px;
+}
+
+.profile-value {
+    -fx-font-size: 13px;
+    -fx-text-fill: #49382F;
+}
+
+.profile-edit {
+    -fx-background-color: transparent;
+    -fx-text-fill: #A97868;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.profile-edit:hover {
+    -fx-text-fill: #49382F;
+}
+
+.profile-logout {
+    -fx-background-color: #49382F;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px;
+    -fx-cursor: hand;
+}
+
+.profile-logout:hover {
+    -fx-background-color: #A97868;
+}
+
+.profile-footer {
+    -fx-font-size: 10px;
+    -fx-text-fill: #806D60;
+}
+
+
+/* ==============================
+   BUCKME - REGISTER
+============================== */
+
+.register-root {
+    -fx-background-color: #F8F2E9;
+}
+
+.register-logo {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+    -fx-letter-spacing: 2px;
+}
+
+.register-back {
+    -fx-background-color: #E9DDC9;
+    -fx-text-fill: #49382F;
+    -fx-font-size: 20px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-min-width: 42px;
+    -fx-min-height: 38px;
+}
+
+.register-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.register-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #806D60;
+}
+
+.register-card {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 20px;
+    -fx-padding: 20px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 20px;
+}
+
+.register-section-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A97868;
+}
+
+.register-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.register-input {
+    -fx-background-color: #F8F2E9;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #A99B8D;
+    -fx-padding: 10px;
+    -fx-font-size: 12px;
+}
+
+.register-input:focused {
+    -fx-border-color: #A97868;
+    -fx-border-width: 1.5px;
+}
+
+.register-submit {
+    -fx-background-color: #49382F;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px;
+    -fx-cursor: hand;
+}
+
+.register-submit:hover {
+    -fx-background-color: #A97868;
+}
+
+.register-footer {
+    -fx-font-size: 10px;
+    -fx-text-fill: #806D60;
+}
+
+
+/* ==============================
+   BUCKME - TRANSFER
+============================== */
+
+.transfer-root {
+    -fx-background-color: #F8F2E9;
+}
+
+.transfer-logo {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+    -fx-letter-spacing: 2px;
+}
+
+.transfer-back {
+    -fx-background-color: #E9DDC9;
+    -fx-text-fill: #49382F;
+    -fx-font-size: 20px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-min-width: 42px;
+    -fx-min-height: 38px;
+}
+
+.transfer-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.transfer-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #806D60;
+}
+
+.transfer-icon {
+    -fx-font-size: 43px;
+    -fx-text-fill: #A97868;
+    -fx-background-color: #E9DDC9;
+    -fx-background-radius: 50px;
+    -fx-min-width: 76px;
+    -fx-min-height: 76px;
+    -fx-alignment: center;
+}
+
+.transfer-description {
+    -fx-font-size: 12px;
+    -fx-text-fill: #806D60;
+}
+
+.transfer-card {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 20px;
+    -fx-padding: 22px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 20px;
+}
+
+.transfer-section-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A97868;
+}
+
+.transfer-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.transfer-input {
+    -fx-background-color: #F8F2E9;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #A99B8D;
+    -fx-padding: 11px;
+    -fx-font-size: 12px;
+}
+
+.transfer-input:focused {
+    -fx-border-color: #A97868;
+    -fx-border-width: 1.5px;
+}
+
+.transfer-amount-box {
+    -fx-background-color: #F8F2E9;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 2px 10px;
+}
+
+.transfer-currency {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A97868;
+}
+
+.transfer-amount-input {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #49382F;
+    -fx-prompt-text-fill: #A99B8D;
+    -fx-padding: 9px 2px;
+    -fx-font-size: 15px;
+}
+
+.transfer-amount-input:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.transfer-submit {
+    -fx-background-color: #49382F;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 15px;
+    -fx-cursor: hand;
+}
+
+.transfer-submit:hover {
+    -fx-background-color: #A97868;
+}
+
+.transfer-notice {
+    -fx-font-size: 11px;
+    -fx-text-fill: #806D60;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.transfer-footer {
+    -fx-font-size: 10px;
+    -fx-text-fill: #806D60;
+}
+
+
+/* ==============================
+   BUCKME - USER MOVEMENT
+============================== */
+
+.user-movement-root {
+    -fx-background-color: #F8F2E9;
+}
+
+.user-movement-header {
+    -fx-background-color: #F8F2E9;
+}
+
+.user-movement-back {
+    -fx-background-color: #E9DDC9;
+    -fx-text-fill: #49382F;
+    -fx-font-size: 20px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-min-width: 42px;
+    -fx-min-height: 38px;
+}
+
+.user-movement-logo {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+    -fx-letter-spacing: 2px;
+}
+
+/* Tarjeta bancaria */
+
+.user-movement-card {
+    -fx-background-color: #49382F;
+    -fx-background-radius: 20px;
+    -fx-padding: 20px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, #49382F22, 12, 0.15, 0, 4);
+}
+
+.user-movement-card-label {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D9C8AA;
+}
+
+.user-movement-card-brand {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D9C8AA;
+}
+
+.user-movement-number {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFCF7;
+}
+
+.user-movement-eye {
+    -fx-background-color: #806D60;
+    -fx-text-fill: #FFFCF7;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.user-movement-balance-label {
+    -fx-font-size: 10px;
+    -fx-text-fill: #D9C8AA;
+}
+
+.user-movement-amount {
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFCF7;
+}
+
+.user-movement-name {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFCF7;
+}
+
+.user-movement-delete {
+    -fx-background-color: #806D60;
+    -fx-text-fill: #FFFCF7;
+    -fx-font-size: 10px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.user-movement-delete:hover {
+    -fx-background-color: #A97868;
+}
+
+/* Historial */
+
+.user-movement-title {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #49382F;
+}
+
+.user-movement-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #806D60;
+}
+
+.user-movement-table {
+    -fx-background-color: #FFFCF7;
+    -fx-background-radius: 13px;
+    -fx-border-color: #D9CFC1;
+    -fx-border-radius: 13px;
+    -fx-padding: 5px;
+}
+
+.user-movement-table .column-header-background {
+    -fx-background-color: #E9DDC9;
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.user-movement-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 36px;
+}
+
+.user-movement-table .column-header .label {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.user-movement-table .table-cell {
+    -fx-text-fill: #49382F;
+    -fx-font-size: 10px;
+    -fx-border-color: transparent;
+    -fx-padding: 9px 5px;
+}
+
+.user-movement-table .table-row-cell {
+    -fx-background-color: #FFFCF7;
+    -fx-border-color: transparent transparent #E9DDC9 transparent;
+}
+
+.user-movement-table .table-row-cell:selected {
+    -fx-background-color: #E9DDC9;
+}
+
+.user-movement-table .placeholder .label {
+    -fx-text-fill: #806D60;
+    -fx-font-size: 11px;
+}
+
+.user-movement-footer {
+    -fx-font-size: 10px;
+    -fx-text-fill: #806D60;
+}

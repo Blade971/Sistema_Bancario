@@ -1,0 +1,134 @@
+
+<?fxml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.PaymentController"
+      prefWidth="480"
+      prefHeight="720"
+      spacing="0"
+      alignment="TOP_CENTER"
+      styleClass="deposit-root"
+      stylesheets="@../css/styles.css">
+
+    <padding>
+        <Insets top="28" right="28" bottom="25" left="28"/>
+    </padding>
+
+    <!-- ENCABEZADO -->
+
+    <HBox alignment="CENTER_LEFT">
+
+        <Button text="←"
+                onAction="#back"
+                styleClass="deposit-back"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Label text="BuckMe."
+               styleClass="deposit-logo"/>
+
+    </HBox>
+
+    <Region prefHeight="30"/>
+
+    <!-- TITULO -->
+
+    <VBox spacing="6" maxWidth="340">
+
+        <Label text="Depósito..."
+               styleClass="deposit-title"/>
+
+        <Label text="Realiza un depósito a tu cuenta."
+               styleClass="deposit-subtitle"/>
+
+    </VBox>
+
+    <Region prefHeight="25"/>
+
+    <!-- FORMULARIO -->
+
+    <VBox spacing="17"
+          maxWidth="340"
+          styleClass="deposit-card">
+
+        <VBox spacing="7">
+
+            <Label text="NÚM. CUENTA"
+                   styleClass="deposit-label"/>
+
+            <TextField fx:id="numero"
+                       promptText="Número de cuenta"
+                       styleClass="deposit-input"/>
+
+        </VBox>
+
+        <VBox spacing="7">
+
+            <Label text="DESTINATARIO"
+                   styleClass="deposit-label"/>
+
+            <TextField fx:id="nombre"
+                       promptText="Nombre del destinatario"
+                       styleClass="deposit-input"/>
+
+        </VBox>
+
+        <VBox spacing="7">
+
+            <Label text="CANTIDAD"
+                   styleClass="deposit-label"/>
+
+            <TextField fx:id="cantidad"
+                       promptText="$ 0.00"
+                       styleClass="deposit-input"/>
+
+        </VBox>
+
+        <VBox spacing="7">
+
+            <Label text="CÓDIGO DE VALIDACIÓN"
+                   styleClass="deposit-label"/>
+
+            <HBox spacing="8">
+
+                <TextField fx:id="codigo"
+                           promptText="Introduce tu código"
+                           styleClass="deposit-input"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Reenviar"
+                        onAction="#resend"
+                        styleClass="deposit-resend"/>
+
+            </HBox>
+
+        </VBox>
+
+        <Region prefHeight="5"/>
+
+        <!-- CONFIRMAR -->
+
+        <Button text="Confirmar depósito"
+                onAction="#submit"
+                maxWidth="Infinity"
+                styleClass="deposit-submit"/>
+
+    </VBox>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <!-- AVISO -->
+
+    <Label text="Operación simulada, sin dinero real"
+           styleClass="deposit-notice"/>
+
+    <Region prefHeight="10"/>
+
+    <Label text="BUCKME · BANCA SIMPLE Y SEGURA"
+           styleClass="deposit-footer"/>
+
+</VBox>
