@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.ejemplo.controllers.MovementController"
+            prefWidth="480"
+            prefHeight="720"
+            styleClass="user-movement-root" stylesheets="@../css/styles.css">
+
+    <!-- Barra superior -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10"
+              styleClass="user-movement-header">
+
+            <padding>
+                <Insets top="18" right="22" bottom="12" left="22"/>
+            </padding>
+
+            <Button text="←"
+                    onAction="#onBack"
+                    styleClass="user-movement-back"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label text="BUCKME"
+                   styleClass="user-movement-logo"/>
+        </HBox>
+    </top>
+
+    <!-- Contenido principal -->
+    <center>
+        <VBox spacing="17" alignment="TOP_CENTER">
+
+            <padding>
+                <Insets top="12" right="22" bottom="18" left="22"/>
+            </padding>
+
+            <!-- Tarjeta de cuenta -->
+            <VBox spacing="13"
+                  maxWidth="360"
+                  styleClass="user-movement-card">
+
+                <HBox alignment="CENTER_LEFT" spacing="8">
+                    <Label text="CUENTA BANCARIA"
+                           styleClass="user-movement-card-label"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Label text="BUCKME"
+                           styleClass="user-movement-card-brand"/>
+                </HBox>
+
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label fx:id="lblNumber"
+                           text="**** ****"
+                           styleClass="user-movement-number"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button text="👁"
+                            onAction="#onEye"
+                            styleClass="user-movement-eye"/>
+                </HBox>
+
+                <VBox spacing="4">
+                    <Label text="SALDO DISPONIBLE"
+                           styleClass="user-movement-balance-label"/>
+
+                    <Label fx:id="lblAmount"
+                           styleClass="user-movement-amount"/>
+                </VBox>
+
+                <HBox alignment="CENTER_LEFT" spacing="8">
+                    <Label fx:id="lblName"
+                           underline="true"
+                           wrapText="true"
+                           styleClass="user-movement-name"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button text="Eliminar"
+                            onAction="#onDelete"
+                            styleClass="user-movement-delete"/>
+                </HBox>
+
+            </VBox>
+
+            <!-- Título del historial -->
+            <VBox spacing="5" maxWidth="360">
+                <Label fx:id="lblTitle"
+                       text="Movimientos"
+                       styleClass="user-movement-title"/>
+
+                <Label text="Consulta el historial de tu cuenta"
+                       styleClass="user-movement-subtitle"/>
+            </VBox>
+
+            <!-- Tabla -->
+            <TableView fx:id="table"
+                       VBox.vgrow="ALWAYS"
+                       maxWidth="360"
+                       styleClass="user-movement-table">
+
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                </columnResizePolicy>
+
+                <columns>
+                    <TableColumn fx:id="colDestinario"
+                                 text="Destinatario"/>
+
+                    <TableColumn fx:id="colFecha"
+                                 text="Fecha"/>
+
+                    <TableColumn fx:id="colMetodoPago"
+                                 text="Método de pago"/>
+
+                    <TableColumn fx:id="colPago"
+                                 text="Pago"/>
+                </columns>
+
+            </TableView>
+
+            <Label text="BUCKME • Tu dinero, bajo control"
+                   styleClass="user-movement-footer"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

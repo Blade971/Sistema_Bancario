@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.PaymentController"
+      alignment="TOP_CENTER"
+      spacing="20"
+      prefWidth="480"
+      prefHeight="720"
+      styleClass="transfer-root" stylesheets="@../css/styles.css">
+
+    <padding>
+        <Insets top="25" right="28" bottom="25" left="28"/>
+    </padding>
+
+    <!-- Barra superior -->
+    <HBox alignment="CENTER_LEFT">
+        <Button text="←"
+                onAction="#back"
+                styleClass="transfer-back"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Label text="BUCKME"
+               styleClass="transfer-logo"/>
+    </HBox>
+
+    <!-- Encabezado -->
+    <VBox alignment="CENTER" spacing="7">
+        <Label text="Transferencias"
+               styleClass="transfer-title"/>
+
+        <Label text="Envía dinero de forma sencilla"
+               styleClass="transfer-subtitle"/>
+    </VBox>
+
+    <!-- Icono decorativo -->
+    <VBox alignment="CENTER" spacing="5">
+        <Label text="⇄"
+               styleClass="transfer-icon"/>
+        <Label text="Transferencia entre cuentas"
+               styleClass="transfer-description"/>
+    </VBox>
+
+    <!-- Formulario -->
+    <VBox spacing="17"
+          maxWidth="350"
+          styleClass="transfer-card">
+
+        <Label text="DATOS DEL DESTINATARIO"
+               styleClass="transfer-section-title"/>
+
+        <VBox spacing="7">
+            <Label text="Número de cuenta"
+                   styleClass="transfer-label"/>
+
+            <TextField fx:id="numero"
+                       promptText="Ingresa el número de cuenta"
+                       styleClass="transfer-input"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Nombre del destinatario"
+                   styleClass="transfer-label"/>
+
+            <TextField fx:id="nombre"
+                       promptText="Nombre completo"
+                       styleClass="transfer-input"/>
+        </VBox>
+
+        <VBox spacing="7">
+            <Label text="Cantidad a transferir"
+                   styleClass="transfer-label"/>
+
+            <HBox alignment="CENTER_LEFT"
+                  spacing="8"
+                  styleClass="transfer-amount-box">
+
+                <Label text="\$"
+                       styleClass="transfer-currency"/>
+
+                <TextField fx:id="cantidad"
+                           promptText="0.00"
+                           styleClass="transfer-amount-input"
+                           HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+
+    </VBox>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <!-- Confirmación -->
+    <VBox spacing="12" maxWidth="350">
+        <Button text="TRANSFERIR DINERO"
+                onAction="#submit"
+                maxWidth="350"
+                styleClass="transfer-submit"/>
+
+        <Label text="Operación simulada, sin dinero real"
+               styleClass="transfer-notice"
+               maxWidth="350"
+               wrapText="true"/>
+    </VBox>
+
+    <Label text="BUCKME • Tu dinero, bajo control"
+           styleClass="transfer-footer"/>
+
+</VBox>

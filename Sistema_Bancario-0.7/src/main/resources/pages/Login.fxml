@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.MainController"
+      alignment="CENTER"
+      spacing="0"
+      prefWidth="480"
+      prefHeight="720"
+      styleClass="login-root"
+      stylesheets="@../css/styles.css">
+
+    <padding>
+        <Insets top="35" right="35" bottom="35" left="35"/>
+    </padding>
+
+    <VBox spacing="12"
+          maxWidth="340"
+          alignment="CENTER_LEFT"
+          styleClass="login-content">
+
+        <!-- LOGOTIPO BUCKME -->
+        <StackPane prefWidth="56"
+                   prefHeight="56"
+                   maxWidth="56"
+                   maxHeight="56"
+                   styleClass="logo-box">
+
+            <Label text="B" styleClass="logo-letter"/>
+        </StackPane>
+
+        <!-- ENCABEZADO -->
+        <VBox spacing="2">
+            <Label text="Login..."
+                   styleClass="login-title"/>
+
+            <Label text="Accede a tu cuenta BuckMe"
+                   styleClass="login-subtitle"/>
+        </VBox>
+
+        <Region prefHeight="15"/>
+
+        <!-- NOMBRE -->
+        <VBox spacing="8">
+            <Label text="NOMBRE O CORREO"
+                   styleClass="field-label"/>
+
+            <TextField fx:id="txtName"
+                       promptText="Escribe tu nombre o correo"
+                       styleClass="buckme-input"/>
+        </VBox>
+
+        <!-- CONTRASEÑA -->
+        <VBox spacing="8">
+            <Label text="CONTRASEÑA"
+                   styleClass="field-label"/>
+
+            <HBox spacing="5" alignment="CENTER">
+
+                <PasswordField fx:id="txtPassword"
+                               promptText="Introduce tu contraseña"
+                               onAction="#login"
+                               styleClass="buckme-input"
+                               HBox.hgrow="ALWAYS"/>
+
+                <TextField fx:id="txtVisible"
+                           promptText="Introduce tu contraseña"
+                           visible="false"
+                           managed="false"
+                           styleClass="buckme-input"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Ver"
+                        onAction="#onEye"
+                        styleClass="buckme-eye"/>
+            </HBox>
+        </VBox>
+
+        <!-- REGISTRO -->
+        <HBox alignment="CENTER_LEFT" spacing="4">
+            <Label text="¿No tienes una cuenta?"
+                   styleClass="login-subtitle"/>
+
+            <Hyperlink text="Regístrate aquí"
+                       onAction="#register"
+                       styleClass="buckme-link"/>
+        </HBox>
+
+        <Region prefHeight="12"/>
+
+        <!-- INICIAR SESIÓN -->
+        <Button text="Entrar"
+                onAction="#login"
+                maxWidth="Infinity"
+                styleClass="buckme-button"/>
+
+        <!-- INFORMACIÓN -->
+        <Label text="Tip: usa 'admin' para la vista de administrador"
+               styleClass="login-tip"
+               wrapText="true"
+               maxWidth="Infinity"/>
+
+    </VBox>
+</VBox>

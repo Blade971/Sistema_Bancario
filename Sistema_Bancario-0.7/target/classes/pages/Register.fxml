@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ejemplo.controllers.RegisterController"
+      alignment="TOP_CENTER"
+      spacing="15"
+      prefWidth="480"
+      prefHeight="720"
+      styleClass="register-root" stylesheets="@../css/styles.css">
+
+    <padding>
+        <Insets top="22" right="28" bottom="22" left="28"/>
+    </padding>
+
+    <!-- Barra superior -->
+    <HBox alignment="CENTER_LEFT">
+        <Button text="←"
+                onAction="#back"
+                styleClass="register-back"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Label text="BUCKME"
+               styleClass="register-logo"/>
+    </HBox>
+
+    <!-- Encabezado -->
+    <VBox alignment="CENTER" spacing="5">
+        <Label text="Crea tu cuenta"
+               styleClass="register-title"/>
+
+        <Label text="Comienza a administrar tu dinero"
+               styleClass="register-subtitle"/>
+    </VBox>
+
+    <!-- Formulario -->
+    <VBox spacing="11"
+          maxWidth="350"
+          styleClass="register-card">
+
+        <Label text="INFORMACIÓN PERSONAL"
+               styleClass="register-section-title"/>
+
+        <VBox spacing="5">
+            <Label text="Nombre completo"
+                   styleClass="register-label"/>
+            <TextField fx:id="nombre"
+                       promptText="Ingresa tu nombre"
+                       styleClass="register-input"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Teléfono"
+                   styleClass="register-label"/>
+            <TextField fx:id="telefono"
+                       promptText="Ingresa tu teléfono"
+                       styleClass="register-input"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Correo electrónico"
+                   styleClass="register-label"/>
+            <TextField fx:id="correo"
+                       promptText="ejemplo@correo.com"
+                       styleClass="register-input"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Contraseña"
+                   styleClass="register-label"/>
+            <PasswordField fx:id="password"
+                           promptText="Crea una contraseña"
+                           styleClass="register-input"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Confirmar contraseña"
+                   styleClass="register-label"/>
+            <PasswordField fx:id="confirmacion"
+                           promptText="Repite tu contraseña"
+                           styleClass="register-input"/>
+        </VBox>
+
+    </VBox>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <!-- Botón de registro -->
+    <Button text="CREAR CUENTA"
+            onAction="#register"
+            maxWidth="350"
+            styleClass="register-submit"/>
+
+    <Label text="BUCKME • Tu dinero, bajo control"
+           styleClass="register-footer"/>
+
+</VBox>
